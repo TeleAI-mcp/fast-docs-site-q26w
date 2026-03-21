@@ -1,2 +1,3 @@
-# fast-docs-site-q26w
-Automated issue comment bot repository
+# Fast Docs Site Q26W
+
+Automated issue comment bot repository.
